@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROQIT - Sustainable Asset Intelligence Platform</title>
+    <meta name="description" content="AI-powered platform re-imagining how businesses manage and optimize assets to unlock operational efficiency and measurable ESG impact">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#10B981',
+                        secondary: '#3B82F6',
+                        accent: '#059669',
+                        dark: '#1F2937',
+                        light: '#F9FAFB'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif']
+                    }
+                }
+            }
+        };
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="font-sans bg-white">
+    <!-- Navigation -->
+    <nav class="bg-white border-b border-gray-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <div class="text-2xl font-bold text-primary">ROQIT</div>
+                    </div>
+                    <div class="hidden md:block ml-10">
+                        <div class="flex items-baseline space-x-8">
+                            <a href="#solutions" class="text-gray-600 hover:text-primary transition-colors">Solutions</a>
+                            <a href="#platform" class="text-gray-600 hover:text-primary transition-colors">Platform</a>
+                            <a href="#about" class="text-gray-600 hover:text-primary transition-colors">About</a>
+                            <a href="#contact" class="text-gray-600 hover:text-primary transition-colors">Contact</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <button class="bg-primary text-white px-6 py-2 rounded-lg hover:bg-accent transition-colors">
+                        Get Started
+                    </button>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-primary">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-white border-t border-gray-200">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#solutions" class="block px-3 py-2 text-gray-600 hover:text-primary">Solutions</a>
+                <a href="#platform" class="block px-3 py-2 text-gray-600 hover:text-primary">Platform</a>
+                <a href="#about" class="block px-3 py-2 text-gray-600 hover:text-primary">About</a>
+                <a href="#contact" class="block px-3 py-2 text-gray-600 hover:text-primary">Contact</a>
+                <button class="w-full text-left bg-primary text-white px-3 py-2 rounded-lg mt-2">
+                    Get Started
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative bg-gradient-to-br from-gray-50 to-light py-20 lg:py-32">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="max-w-lg">
+                    <h1 class="text-4xl lg:text-6xl font-bold text-dark leading-tight mb-6">
+                        The future of <span class="text-primary">sustainable asset intelligence</span> starts here
+                    </h1>
+                    <p class="text-xl text-gray-600 mb-8 leading-relaxed">
+                        ROQIT is a modular, AI powered platform re-imagining how businesses manage and optimize assets - mobile or stationary - to unlock operational efficiency and measurable ESG impact.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button class="bg-primary text-white px-8 py-4 rounded-lg font-semibold hover:bg-accent transition-colors transform hover:scale-105">
+                            Contact Us Today
+                        </button>
+                        <button class="border border-gray-300 text-gray-700 px-8 py-4 rounded-lg font-semibold hover:border-primary hover:text-primary transition-colors">
+                            Watch Demo
+                        </button>
+                    </div>
+                </div>
+                <div class="relative">
+                    <!-- Hero dashboard mockup with real data visualization -->
+                    <!-- A modern fleet management dashboard showing analytics and metrics on multiple screens -->
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600" alt="Fleet management dashboard interface" class="rounded-2xl shadow-2xl" />
+                    
+                    <!-- Floating metrics cards -->
+                    <div class="absolute -top-4 -left-4 bg-white rounded-xl shadow-lg p-4 transform rotate-3">
+                        <div class="text-sm text-gray-500">CO2 Saved</div>
+                        <div class="text-2xl font-bold text-primary">3.6 <span class="text-sm">Kgs</span></div>
+                        <div class="text-xs text-primary">↑ 12% from last week</div>
+                    </div>
+                    
+                    <div class="absolute -bottom-4 -right-4 bg-white rounded-xl shadow-lg p-4 transform -rotate-2">
+                        <div class="text-sm text-gray-500">Cost Efficiency</div>
+                        <div class="text-2xl font-bold text-secondary">30-40%</div>
+                        <div class="text-xs text-gray-500">lower than competitors</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Benefits -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl lg:text-4xl font-bold text-dark mb-4">
+                    An operating system for the world's <span class="text-primary">physical assets</span>
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Built for India's compliance, routes, and driver behaviors with rapid deployment and cost efficiency.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-light rounded-2xl p-8 hover:shadow-lg transition-shadow">
+                    <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-dollar-sign text-primary text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-dark mb-3">Cost Efficiency</h3>
+                    <p class="text-gray-600 mb-4">30-40% lower than Global Platforms.</p>
+                    <div class="text-2xl font-bold text-primary">30-40%</div>
+                </div>
+                
+                <div class="bg-light rounded-2xl p-8 hover:shadow-lg transition-shadow">
+                    <div class="w-12 h-12 bg-secondary/10 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-map-marker-alt text-secondary text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-dark mb-3">Local Expertise</h3>
+                    <p class="text-gray-600 mb-4">Built for India's compliance, routes, and driver behaviors.</p>
+                    <div class="text-2xl font-bold text-secondary">🇮🇳</div>
+                </div>
+                
+                <div class="bg-light rounded-2xl p-8 hover:shadow-lg transition-shadow">
+                    <div class="w-12 h-12 bg-accent/10 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-rocket text-accent text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-dark mb-3">Rapid Deployment</h3>
+                    <p class="text-gray-600 mb-4">Go live in 30 days vs. 90+ days for competitors.</p>
+                    <div class="text-2xl font-bold text-accent">30 days</div>
+                </div>
+                
+                <div class="bg-light rounded-2xl p-8 hover:shadow-lg transition-shadow">
+                    <div class="w-12 h-12 bg-purple-100 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-plug text-purple-600 text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-dark mb-3">Device Agnostic</h3>
+                    <p class="text-gray-600 mb-4">Seamlessly works with any hardware, software, or fleet type.</p>
+                    <div class="text-2xl font-bold text-purple-600">∞</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Dashboard Preview -->
+    <section id="platform" class="py-20 bg-gradient-to-br from-gray-50 to-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl lg:text-4xl font-bold text-dark mb-4">
+                    Real-time Analytics Dashboard
+                </h2>
+                <p class="text-xl text-gray-600">
+                    Monitor your fleet operations with comprehensive data visualization and insights
+                </p>
+            </div>
+            
+            <!-- Dashboard mockup with real data -->
+            <div class="bg-white rounded-2xl shadow-2xl p-8 mb-12">
+                <div class="flex flex-col lg:flex-row gap-8">
+                    <!-- Left sidebar - metrics -->
+                    <div class="lg:w-1/3 space-y-6">
+                        <div class="bg-primary/5 rounded-xl p-6">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-gray-600">Total Trips</span>
+                                <span class="text-primary text-sm">↑ 12% from last week</span>
+                            </div>
+                            <div class="text-3xl font-bold text-dark">40,689</div>
+                        </div>
+                        
+                        <div class="bg-secondary/5 rounded-xl p-6">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-gray-600">Distance (Km)</span>
+                                <span class="text-secondary text-sm">↑ 05% from last week</span>
+                            </div>
+                            <div class="text-3xl font-bold text-dark">14,908</div>
+                        </div>
+                        
+                        <div class="bg-accent/5 rounded-xl p-6">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-gray-600">CO2 Saved</span>
+                                <span class="text-accent text-sm">↑ 12% from last week</span>
+                            </div>
+                            <div class="text-3xl font-bold text-dark">3.6 <span class="text-lg">Kgs</span></div>
+                        </div>
+                        
+                        <div class="bg-purple-50 rounded-xl p-6">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-gray-600">Driving Efficiency</span>
+                                <span class="text-purple-600 text-sm">↑ 07% from last week</span>
+                            </div>
+                            <div class="text-3xl font-bold text-dark">4.98 <span class="text-lg">Km/kWh</span></div>
+                        </div>
+                    </div>
+                    
+                    <!-- Right side - charts and data visualization -->
+                    <div class="lg:w-2/3">
+                        <!-- Real analytics dashboard showing fleet management data -->
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" alt="Analytics dashboard with charts and metrics" class="rounded-xl mb-6 w-full" />
+                        
+                        <!-- Vehicle allocation chart -->
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div class="bg-gray-50 rounded-xl p-6">
+                                <h4 class="font-semibold text-dark mb-4">Vehicle Operation Metrics</h4>
+                                <div class="space-y-3">
+                                    <div class="flex justify-between items-center">
+                                        <span class="text-gray-600">Total Vehicles</span>
+                                        <span class="font-semibold">600</span>
+                                    </div>
+                                    <div class="flex justify-between items-center">
+                                        <span class="text-gray-600">Allocated</span>
+                                        <span class="font-semibold text-primary">300</span>
+                                    </div>
+                                    <div class="flex justify-between items-center">
+                                        <span class="text-gray-600">Maintenance</span>
+                                        <span class="font-semibold text-orange-500">100</span>
+                                    </div>
+                                    <div class="w-full bg-gray-200 rounded-full h-2">
+                                        <div class="bg-primary h-2 rounded-full" style="width: 50%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-gray-50 rounded-xl p-6">
+                                <h4 class="font-semibold text-dark mb-4">Driver Operation Metrics</h4>
+                                <div class="space-y-3">
+                                    <div class="flex justify-between items-center">
+                                        <span class="text-gray-600">Active Drivers</span>
+                                        <span class="font-semibold">400</span>
+                                    </div>
+                                    <div class="flex justify-between items-center">
+                                        <span class="text-gray-600">Allocated</span>
+                                        <span class="font-semibold text-secondary">300</span>
+                                    </div>
+                                    <div class="flex justify-between items-center">
+                                        <span class="text-gray-600">Efficiency Rate</span>
+                                        <span class="font-semibold text-accent">85%</span>
+                                    </div>
+                                    <div class="w-full bg-gray-200 rounded-full h-2">
+                                        <div class="bg-secondary h-2 rounded-full" style="width: 75%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section id="solutions" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl lg:text-4xl font-bold text-dark mb-4">
+                    Comprehensive Solutions
+                </h2>
+                <p class="text-xl text-gray-600">
+                    Everything you need to manage and optimize your fleet operations
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12 items-center mb-20">
+                <div>
+                    <h3 class="text-2xl font-bold text-dark mb-6">Fleet Management</h3>
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-map-marked-alt text-primary mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold text-dark">GPS Tracking</h4>
+                                <p class="text-gray-600">Real-time location tracking with geofencing capabilities</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-user-check text-primary mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold text-dark">Driver Behavior Analytics</h4>
+                                <p class="text-gray-600">Monitor and improve driver performance with detailed scorecards</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-tools text-primary mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold text-dark">Predictive Maintenance</h4>
+                                <p class="text-gray-600">AI-powered maintenance scheduling to prevent breakdowns</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-mobile-alt text-primary mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold text-dark">Mobile Apps</h4>
+                                <p class="text-gray-600">Native apps for drivers and fleet managers</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="bg-primary text-white px-6 py-3 rounded-lg hover:bg-accent transition-colors">
+                        Learn More
+                    </button>
+                </div>
+                <div>
+                    <!-- Fleet management dashboard visualization -->
+                    <img src="https://images.unsplash.com/photo-1565728744382-61accd4aa148?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400" alt="Fleet management vehicles and technology interface" class="rounded-2xl shadow-xl" />
+                </div>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="lg:order-2">
+                    <h3 class="text-2xl font-bold text-dark mb-6">Operational Optimization</h3>
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-route text-secondary mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold text-dark">Route Planning</h4>
+                                <p class="text-gray-600">AI-optimized routing for maximum efficiency</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-shipping-fast text-secondary mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold text-dark">Delivery Assignment</h4>
+                                <p class="text-gray-600">Smart allocation of deliveries to optimize resources</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-battery-three-quarters text-secondary mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold text-dark">Fuel/EV Charge Optimization</h4>
+                                <p class="text-gray-600">Optimize energy consumption and reduce costs</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-chart-line text-secondary mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold text-dark">Analytics Dashboards</h4>
+                                <p class="text-gray-600">Comprehensive insights and reporting tools</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="bg-secondary text-white px-6 py-3 rounded-lg hover:bg-blue-600 transition-colors">
+                        Learn More
+                    </button>
+                </div>
+                <div class="lg:order-1">
+                    <!-- Logistics and analytics dashboard -->
+                    <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400" alt="Logistics analytics and optimization dashboard" class="rounded-2xl shadow-xl" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Platform Features Matrix -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl lg:text-4xl font-bold text-dark mb-4">
+                    ROQIT Integrated Platform
+                </h2>
+                <p class="text-xl text-gray-600">
+                    Comprehensive platform capabilities across all business functions
+                </p>
+            </div>
+            
+            <div class="bg-white rounded-2xl shadow-xl p-8 overflow-x-auto">
+                <table class="w-full">
+                    <thead>
+                        <tr class="border-b border-gray-200">
+                            <th class="text-left py-4 px-4 font-semibold text-dark">Feature Category</th>
+                            <th class="text-center py-4 px-4 font-semibold text-dark">Core</th>
+                            <th class="text-center py-4 px-4 font-semibold text-dark">Pro</th>
+                            <th class="text-center py-4 px-4 font-semibold text-dark">Enterprise</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-b border-gray-100 hover:bg-gray-50">
+                            <td class="py-4 px-4 font-medium">Device Agnostic Compatible</td>
+                            <td class="py-4 px-4 text-center"><i class="fas fa-check text-primary"></i></td>
+                            <td class="py-4 px-4 text-center"><i class="fas fa-check text-primary"></i></td>
+                            <td class="py-4 px-4 text-center"><i class="fas fa-check text-primary"></i></td>
+                        </tr>
+                        <tr class="border-b border-gray-100 hover:bg-gray-50">
+                            <td class="py-4 px-4 font-medium">Fleet Safety & Driver Performance</td>
+                            <td class="py-4 px-4 text-center"><i class="fas fa-check text-primary"></i></td>
+                            <td class="py-4 px-4 text-center"><i class="fas fa-check text-primary"></i></td>
+                            <td class="py-4 px-4 text-center"><i class="fas fa-check text-primary"></i></td>
+                        </tr>
+                        <tr class="border-b border-gray-100 hover:bg-gray-50">
+                            <td class="py-4 px-4 font-medium">AI/ML Predictive Maintenance</td>
+                            <td class="py-4 px-4 text-center">-</td>
+                            <td class="py-4 px-4 text-center"><i class="fas fa-check text-secondary"></i></td>
+                            <td class="py-4 px-4 text-center"><i class="fas fa-check text-secondary"></i></td>
+                        </tr>
+                        <tr class="border-b border-gray-100 hover:bg-gray-50">
+                            <td class="py-4 px-4 font-medium">Smart Route Optimization</td>
+                            <td class="py-4 px-4 text-center">-</td>
+                            <td class="py-4 px-4 text-center"><i class="fas fa-check text-secondary"></i></td>
+                            <td class="py-4 px-4 text-center"><i class="fas fa-check text-secondary"></i></td>
+                        </tr>
+                        <tr class="border-b border-gray-100 hover:bg-gray-50">
+                            <td class="py-4 px-4 font-medium">GHG Accounting & Carbon Credits</td>
+                            <td class="py-4 px-4 text-center">-</td>
+                            <td class="py-4 px-4 text-center">-</td>
+                            <td class="py-4 px-4 text-center"><i class="fas fa-check text-accent"></i></td>
+                        </tr>
+                        <tr class="border-b border-gray-100 hover:bg-gray-50">
+                            <td class="py-4 px-4 font-medium">Insurance as a Service</td>
+                            <td class="py-4 px-4 text-center">-</td>
+                            <td class="py-4 px-4 text-center">-</td>
+                            <td class="py-4 px-4 text-center"><i class="fas fa-check text-accent"></i></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mobile Features -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl lg:text-4xl font-bold text-dark mb-4">
+                    Comprehensive Mobile Features
+                </h2>
+                <p class="text-xl text-gray-600">
+                    Manage your fleet operations on the go with our powerful mobile applications
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-mobile-alt text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-dark mb-4">Simplicity</h3>
+                    <p class="text-gray-600">
+                        Designed with ease of use in mind, the ROQIT Fleet app streamlines fleet management with intuitive workflows.
+                    </p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-secondary/10 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-shield-alt text-secondary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-dark mb-4">Security</h3>
+                    <p class="text-gray-600">
+                        Built with robust security measures, ensuring data privacy and compliance with industry standards.
+                    </p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-accent/10 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-palette text-accent text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-dark mb-4">Design</h3>
+                    <p class="text-gray-600">
+                        A clean and modern interface ensures seamless user experience and efficient task completion.
+                    </p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-purple-100 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-universal-access text-purple-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-dark mb-4">Accessibility</h3>
+                    <p class="text-gray-600">
+                        Available on mobile and web, empowering fleet managers to oversee operations from anywhere.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sustainability Features -->
+    <section class="py-20 bg-gradient-to-br from-primary/5 to-accent/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl lg:text-4xl font-bold text-dark mb-6">
+                        Compliance & Carbon Accounting
+                    </h2>
+                    <p class="text-xl text-gray-600 mb-8">
+                        Measure and monetize fleet emissions with AI-powered carbon credit tracking.
+                    </p>
+                    
+                    <div class="space-y-6 mb-8">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-8 h-8 bg-primary rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <i class="fas fa-leaf text-white text-sm"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-dark mb-2">Real-time Emissions Tracking</h4>
+                                <p class="text-gray-600">Monitor CO2 emissions across your entire fleet with precise measurements</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="w-8 h-8 bg-accent rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <i class="fas fa-coins text-white text-sm"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-dark mb-2">Carbon Credit Management</h4>
+                                <p class="text-gray-600">Generate and trade carbon credits from your sustainability initiatives</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="w-8 h-8 bg-secondary rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <i class="fas fa-chart-bar text-white text-sm"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-dark mb-2">ESG Reporting</h4>
+                                <p class="text-gray-600">Comprehensive environmental impact reports for stakeholders</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="bg-primary text-white px-8 py-4 rounded-lg hover:bg-accent transition-colors">
+                        Explore Sustainability Features
+                    </button>
+                </div>
+                <div>
+                    <!-- Sustainable technology and environmental impact visualization -->
+                    <img src="https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400" alt="Sustainable technology with wind turbines and green energy systems" class="rounded-2xl shadow-xl" />
+                    
+                    <!-- Floating sustainability metrics -->
+                    <div class="bg-white rounded-xl shadow-lg p-6 -mt-16 ml-8 max-w-sm relative z-10">
+                        <h4 class="font-semibold text-dark mb-4">Sustainability Impact</h4>
+                        <div class="space-y-3">
+                            <div class="flex justify-between">
+                                <span class="text-gray-600">CO2 Reduced</span>
+                                <span class="font-semibold text-primary">847 tons</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-gray-600">Carbon Credits</span>
+                                <span class="font-semibold text-accent">1,240</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-gray-600">ESG Score</span>
+                                <span class="font-semibold text-secondary">A+</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl lg:text-4xl font-bold text-dark mb-4">
+                    Trusted by Industry Leaders
+                </h2>
+                <p class="text-xl text-gray-600">
+                    See how ROQIT is transforming fleet operations across industries
+                </p>
+            </div>
+            
+            <div class="bg-gradient-to-br from-primary/5 to-secondary/5 rounded-3xl p-12 text-center max-w-4xl mx-auto">
+                <div class="mb-8">
+                    <!-- Professional business person in modern office environment -->
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150" alt="Jonathan Barkl, CEO of Olectra Greentech" class="w-20 h-20 rounded-full mx-auto object-cover shadow-lg" />
+                </div>
+                <blockquote class="text-2xl lg:text-3xl font-medium text-dark mb-8 leading-relaxed">
+                    "With ROQIT, we finally have visibility on everything - driver behavior, route efficiency, even carbon data. It's like mission control for our logistics."
+                </blockquote>
+                <div>
+                    <div class="font-semibold text-dark text-lg">Jonathan Barkl</div>
+                    <div class="text-gray-600">Co-founder and CEO, Olectra Greentech</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gradient-to-br from-gray-50 to-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12">
+                <div>
+                    <h2 class="text-3xl lg:text-4xl font-bold text-dark mb-6">
+                        Ready to improve your business?
+                    </h2>
+                    <p class="text-xl text-gray-600 mb-8">
+                        Join thousands of businesses already using ROQIT to communicate with moving assets and optimize their operations.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center">
+                                <i class="fas fa-phone text-primary"></i>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-dark">Phone</div>
+                                <div class="text-gray-600">+91 98765 43210</div>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-secondary/10 rounded-xl flex items-center justify-center">
+                                <i class="fas fa-envelope text-secondary"></i>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-dark">Email</div>
+                                <div class="text-gray-600">contact@roqit.com</div>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-accent/10 rounded-xl flex items-center justify-center">
+                                <i class="fas fa-map-marker-alt text-accent"></i>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-dark">Office</div>
+                                <div class="text-gray-600">Bangalore, India</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-2xl shadow-xl p-8">
+                    <h3 class="text-2xl font-bold text-dark mb-6">Contact Us</h3>
+                    <form class="space-y-6" data-mock="true">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">First Name</label>
+                                <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="John" data-mock="true">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Last Name</label>
+                                <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="Doe" data-mock="true">
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Company</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="Your Company" data-mock="true">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+                            <input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="john@company.com" data-mock="true">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Phone</label>
+                            <input type="tel" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="+91 98765 43210" data-mock="true">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Fleet Size</label>
+                            <select class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent" data-mock="true">
+                                <option>1-10 vehicles</option>
+                                <option>11-50 vehicles</option>
+                                <option>51-100 vehicles</option>
+                                <option>100+ vehicles</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+                            <textarea rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="Tell us about your fleet management needs..." data-mock="true"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-primary text-white px-6 py-4 rounded-lg font-semibold hover:bg-accent transition-colors">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="md:col-span-2">
+                    <div class="text-2xl font-bold text-primary mb-4">ROQIT</div>
+                    <p class="text-gray-300 mb-6 max-w-md">
+                        AI-powered platform re-imagining how businesses manage and optimize assets to unlock operational efficiency and measurable ESG impact.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-300 hover:text-primary transition-colors">
+                            <i class="fab fa-linkedin text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-primary transition-colors">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-primary transition-colors">
+                            <i class="fab fa-facebook text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Solutions</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-300 hover:text-primary transition-colors">Fleet Management</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-primary transition-colors">Route Optimization</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-primary transition-colors">Carbon Accounting</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-primary transition-colors">Insurance Services</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#about" class="text-gray-300 hover:text-primary transition-colors">About Us</a></li>
+                        <li><a href="#contact" class="text-gray-300 hover:text-primary transition-colors">Contact</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-primary transition-colors">Privacy Policy</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-primary transition-colors">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center text-gray-300">
+                <p>&copy; 2024 ROQIT. All rights reserved. Built with sustainable technology principles.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        (function() {
+            // Mobile menu functionality
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            
+            if (mobileMenuBtn && mobileMenu) {
+                mobileMenuBtn.addEventListener('click', function() {
+                    mobileMenu.classList.toggle('hidden');
+                });
+            }
+            
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+            
+            // Form submission handling (placeholder)
+            const contactForm = document.querySelector('form[data-mock="true"]');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    // TODO: Implement actual form submission logic
+                    alert('Thank you for your interest! We will contact you soon.');
+                });
+            }
+            
+            // Add animation on scroll for dashboard metrics
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+            
+            // Apply animation to metric cards
+            document.querySelectorAll('.bg-primary\\/5, .bg-secondary\\/5, .bg-accent\\/5, .bg-purple-50').forEach(card => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(card);
+            });
+        })();
+    </script>
+</body>
+</html>

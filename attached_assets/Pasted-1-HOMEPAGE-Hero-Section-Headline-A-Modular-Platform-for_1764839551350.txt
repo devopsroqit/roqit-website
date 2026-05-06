@@ -1,0 +1,57 @@
+1. HOMEPAGE
+Hero Section
+Headline:
+A Modular Platform for Real-Time Asset, Operations & ESG Intelligence
+Subheading:
+Built to track, analyse, and optimise assets across industries — from fleets to railways to maritime — using IoT, telematics, and AI-driven insights.
+Primary Buttons:
+Request Demo
+Explore Platform
+Background Visual:
+Abstract IoT + data-flow graphic (non fleet-specific).
+ 
+Key Highlights Section	
+Title:
+One Platform. Every Asset. Any Industry.
+Bullets:
+Real-time location, health, and operational insights
+ESG & carbon intelligence
+Modular design — activate only what you need
+Works with any IoT device or OEM API
+AI-driven analytics and alerts
+Platform Modules Snapshot
+Module Cards:
+Asset Tracking
+Track assets in real time with precise telematics, behavioural data, and operational metrics.
+Operations Management
+Digitise trips, driver workflows, tasks, and incidents with end-to-end visibility.
+ESG & Carbon Intelligence
+Measure, monitor, and reduce emissions with accurate data and automated reporting.
+Insurance & Risk
+Predictive scoring, incident insights, and risk models enabling pay-per-use insurance.
+Analytics & Reporting
+Dashboards, trends, anomalies, and predictive analytics for smarter decision-making.
+Industries We Serve
+Text:
+ROQIT adapts to fleets, railways, maritime operations, mining, logistics, and any asset-intensive business.
+Add Industry icons 
+
+Inclusion of AION-Tech Solutions as the parent company of ROQIT 
+
+At relevant places on the web-site, include that ROQIT is an AION-tech Company with logo demonstration and links leading to AION-Tech link
+2. PLATFORM PAGE
+Platform Overview
+Text:
+ROQIT is a modular SaaS platform built to track, analyse, and optimise assets across industries.Using telematics, IoT, OEM APIs, and AI, the platform delivers real-time insights into operations, safety, performance, and emissions — all in one unified dashboard.
+Add variation of that circular diagram 
+Modules Section 
+1. Asset Tracking
+Real-time GPS, telemetry, driver behaviour, engine data, utilisation reports, heatmaps, trip history, alerts, and diagnostics.
+2. Operations Management
+Trip planning, dispatching, route optimisation, duty logs, compliance checks, driver workflows, task status, and attendance.
+3. ESG & Carbon Intelligence
+Automated emissions calculation, carbon footprint dashboards, ESG scoring, ready-for-trading carbon credits, and sustainability insights.
+4. Insurance & Risk
+Predictive models, incident detection, risk scoring, premium mapping, and data to power pay-per-use insurance.
+5. Analytics & Reporting
+Custom dashboards, business KPIs, anomaly detection, bottleneck analysis, and AI-powered recommendations.
