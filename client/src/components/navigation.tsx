@@ -24,10 +24,14 @@ export default function Navigation() {
         <div className="flex justify-between items-center h-20 gap-8">
           {/* Left: ROQIT + Tagline */}
           <div className="flex-shrink-0 px-4 py-3 rounded bg-[ffffff]">
-            <Link href="/" data-testid="link-home">
-              <img 
-                src={theme === 'dark' ? roqitLogoWhite : roqitLogoBlack} 
-                alt="ROQIT" 
+            <Link
+              href="/"
+              data-testid="link-home"
+              onClick={() => window.scrollTo(0, 0)}
+            >
+              <img
+                src={theme === 'dark' ? roqitLogoWhite : roqitLogoBlack}
+                alt="ROQIT"
                 className="h-10 w-auto object-contain"
               />
             </Link>

@@ -1,6 +1,6 @@
 import { X } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import demoVideo from "@assets/Roqit Version 1 Indian_1754031016554.mp4";
+import demoVideo from "@assets/Roqit Version 1 Indian_1754031016554_optimized.mp4";
 
 interface VideoModalProps {
   isOpen: boolean;
@@ -29,6 +29,7 @@ export default function VideoModal({ isOpen, onClose }: VideoModalProps) {
           <video
             controls
             autoPlay
+            preload="none"
             className="w-full h-auto"
             data-testid="video-demo"
           >

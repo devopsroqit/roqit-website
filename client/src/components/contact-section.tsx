@@ -6,9 +6,10 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { Label } from "@/components/ui/label";
 import { useToast } from "@/hooks/use-toast";
 import { useMutation } from "@tanstack/react-query";
-import { apiRequest } from "@/lib/queryClient";
 import { Mail, MapPin } from "lucide-react";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
+
+const WEB3FORMS_ACCESS_KEY = "YOUR_WEB3FORMS_ACCESS_KEY_HERE";
 
 export default function ContactSection() {
   const { toast } = useToast();
@@ -26,7 +27,34 @@ export default function ContactSection() {
 
   const contactMutation = useMutation({
     mutationFn: async (data: typeof formData) => {
-      return await apiRequest("POST", "/api/contact", data);
+      const res = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          access_key: WEB3FORMS_ACCESS_KEY,
+          subject: `New Contact Form Submission from ${data.name} - ROQIT`,
+          from_name: "ROQIT Website Contact Form",
+          replyto: data.email,
+          name: data.name,
+          email: data.email,
+          company: data.company,
+          website: data.website || "(not provided)",
+          industry: data.industry,
+          company_size: data.companySize,
+          asset_types: data.assetTypes,
+          number_of_assets: data.numberOfAssets,
+          uses_iot_system: data.usesIotSystem,
+        }),
+      });
+
+      const json = await res.json();
+      if (!res.ok || !json.success) {
+        throw new Error(json.message || "Failed to submit contact form");
+      }
+      return json;
     },
     onSuccess: () => {
       toast({
