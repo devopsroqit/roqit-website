@@ -9,7 +9,7 @@ import { useMutation } from "@tanstack/react-query";
 import { Mail, MapPin } from "lucide-react";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 
-const WEB3FORMS_ACCESS_KEY = "YOUR_WEB3FORMS_ACCESS_KEY_HERE";
+const WEB3FORMS_ACCESS_KEY = "0355aa9c-fe79-4435-b450-d8e4d0be2837";
 
 export default function ContactSection() {
   const { toast } = useToast();
